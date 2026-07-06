@@ -14,7 +14,7 @@ DiskClear 是一款基于 Qt 的跨平台磁盘清理工具，用于扫描系统
 
 ## 清理范围
 
-DiskClear 内置多类清理规则，并按 Windows、macOS、Linux 的目录结构进行适配。
+DiskClear 内置多类清理规则，并按 Windows 的目录结构进行适配。
 
 典型覆盖范围包括：
 
